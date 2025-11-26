@@ -1,0 +1,10 @@
+id1, qtd1, value1 = input().split()
+id1 = int(id1)
+qtd1 = int(qtd1)
+value1 = float(value1)
+
+id2, qtd2, value2 = input().split()
+id2 = int(id2)
+qtd2 = int(qtd2)
+value2 = float(value2)
+print(f'VALOR A PAGAR: R$ {(qtd1 * value1) + (qtd2 * value2):.2f}')
