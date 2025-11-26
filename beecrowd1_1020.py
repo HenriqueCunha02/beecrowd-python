@@ -1,6 +1,7 @@
-age_days = int(input())
+age =  int(input())
 
-age_years = age_days // 365
+years = age // 365
+months = (age % 365) // 30
+days = (age % 365) % 30
 
-print(age_years)
-
+print(f'{years} ano(s)\n{months} mes(es)\n{days} dia(s)')
